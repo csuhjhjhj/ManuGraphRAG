@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+
+# Local artifacts
+*.zip
+*.rar
+*.7z
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
